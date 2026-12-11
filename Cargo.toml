@@ -10,6 +10,10 @@ readme = "README.md"
 keywords = ["autumn", "teams", "bot", "botframework", "chatops"]
 categories = ["web-programming", "api-bindings"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [features]
 # Test helpers: a token authority with a fixed test key. Never use in production.
 testing = []
