@@ -606,7 +606,7 @@ impl Plugin for TeamsPlugin {
         Some(
             PluginContract::new(env!("CARGO_PKG_NAME"))
                 .plugin_version(env!("CARGO_PKG_VERSION"))
-                .autumn_web("0.11"),
+                .autumn_web("0.12"),
         )
     }
 

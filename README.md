@@ -1,6 +1,6 @@
 # autumn-plugin-teams
 
-Microsoft Teams plugin for [autumn-web](https://autumn-web.app) 0.11.
+Microsoft Teams plugin for [autumn-web](https://autumn-web.app) 0.12.
 
 - A Bot Framework route. It checks the Connector JWT before it reads the
   body.
